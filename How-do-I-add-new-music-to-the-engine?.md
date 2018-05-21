@@ -18,7 +18,7 @@ So you want to add new music into the engine, then follow these steps.
 
 ![Example](https://imgur.com/TI9UmMM.png)
 
-Open creation code and just replace the value on levelmusic with the variable you just created.
+Open **Creation Code** and replace the value on _levelmusic_ with the variable you just created.
 ![Example](https://imgur.com/uhFIuck.png)
 
 Then give the engine a go and if it works correctly you should be able to listen to the music you just added, otherwise the game will splat a error right on your face and you'll have to find what's wrong.
