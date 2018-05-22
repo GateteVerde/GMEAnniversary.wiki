@@ -4,17 +4,17 @@ So you want to add new music into the engine, then follow these steps.
 
 ![Example](https://imgur.com/rZ2ns2u.png)
 
-**2.-** Open the music folder and add the music you want. (I recommend using **.ogg** files for this task)
+Once inside that folder, import a music file such as a .mp3 or a .ogg file (I recommend the latter one) and remember the name you gave to it.
 
-**3.-** Once you add the file, open **gmemusicini.ini** and add the following information in there.
+**2.-** Once you add the file, open **gmemusicini.ini** and add the following information in there.
 
 ![Example](https://imgur.com/D6J2nKy.png)
 
-**4.-** Save the changes and find a script called **init_globals_music()**, once you open the script create a variable with this format.
+**3.-** Save the changes and find a script called **init_globals_music()**, once you open the script create a variable with this format.
 
 ![Example](https://imgur.com/iKkNMGe.png)
 
-**5.-** If you did the previous steps correctly, open any level and right-click the controller object which is usually found at the top-left corner of the room and you will see the following menu.
+**4.-** If you did the previous steps correctly, open any level and right-click the controller object which is usually found at the top-left corner of the room and you will see the following menu.
 
 ![Example](https://imgur.com/TI9UmMM.png)
 
