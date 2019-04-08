@@ -26,4 +26,4 @@ Shyguys are not vulnerable to stomps due they are solid on top, invulnerable to 
 In the **Step** event you write the behaviour of the enemy, you can use **event_inherited()** to use the default movement script.
 
 Conveyor belt, lava and moving platform collisions are handled in the **End Step** event. I suggest adding animations in there as well. 
-![](https://imgur.com/DbyOWE3.png)
+![Step Event Example](https://imgur.com/DbyOWE3.png)
